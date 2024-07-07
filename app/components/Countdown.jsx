@@ -57,7 +57,7 @@ export default function Countdown({ targetDate }) {
 							<div className="flex flex-col items-center">
 								<span
 									suppressHydrationWarning
-									className="text-2xl leading-none block lg:text-4xl proportional-nums"
+									className="text-3xl leading-none block lg:text-4xl proportional-nums"
 								>
 									{formatTime(item.value)}
 								</span>

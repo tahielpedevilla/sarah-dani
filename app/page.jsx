@@ -11,7 +11,7 @@ export const monteCarlo = MonteCarlo({ subsets: ["latin"], weight: ["400"] })
 
 export default function Home() {
 	return (
-		<main className="flex relative lg:max-w-3xl mx-auto min-h-screen flex-col items-center border-x border-[#B4A180]">
+		<main className="flex relative lg:max-w-3xl mx-auto min-h-screen flex-col items-center border-x border-x-[#B4A180]">
 			<AudioPlayer />
 			<section className="h-[100svh] w-full bg-[url('/hero-bg.jpg')] bg-cover">
 				<div className="bg-black/50 h-full w-full flex items-center justify-center relative">
@@ -59,17 +59,17 @@ export default function Home() {
 				</svg>
 			</section>
 			<section className="px-8 py-20 bg-[#FFFDF7] text-[#191919] w-full grid place-items-center">
-				<div className="border-2 border-[#B4A180] flex flex-col items-center py-12 px-8 w-full text-center">
+				<div className="border-2 border-[#B4A180] flex flex-col items-center py-12 px-4 w-full text-center">
 					<p className={`${monteCarlo.className} text-3xl mb-8`}>
 						Con la bendición de Dios y en compañía de nuestros padres
 					</p>
-					<span className={`${monteCarlo.className} text-3xl mb-4`}>
+					<span className={`${monteCarlo.className} text-3xl mb-2`}>
 						Padres de la novia
 					</span>
 					<span className="text-lg mb-2">Sr. Marcos Julio Molina</span>
 					<span className="text-lg mb-8">Sra. Cynthia Valeria Alcaraz</span>
 
-					<span className={`${monteCarlo.className} text-3xl mb-4`}>
+					<span className={`${monteCarlo.className} text-3xl mb-2`}>
 						Padres del novio
 					</span>
 					<span className="text-lg mb-2">Sr. Darwin José Silva</span>
@@ -150,7 +150,7 @@ export default function Home() {
 					viewBox="0 0 873 81"
 					fill="none"
 					xmlns="http://www.w3.org/2000/svg"
-					className="h-6 mx-auto mt-12"
+					className="h-6 mx-auto mt-16"
 				>
 					<circle cx="693.5" cy="39.5" r="9" stroke="#000" stroke-width="3" />
 					<circle cx="736" cy="39.5" r="9" stroke="#000" stroke-width="3" />
@@ -281,9 +281,22 @@ export default function Home() {
 					<path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
 				</svg>
 			</section>
-			<section className="w-full relative py-20 overflow-x-hidden">
+			<section className="w-full relative py-10 overflow-x-hidden">
 				<Carousel />
 			</section>
+			<footer className="w-full py-4 px-6 border-t border-t-[#B4A180]">
+				<p className="text-sm text-[#191919] text-center">
+					Desarrollado por{" "}
+					<a
+						href="http://tahielpedevilla.com"
+						className="font-medium text-[#B4A180] hover:text-[#8C7A5B] transition-colors duration-300"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Tahiel Pedevilla
+					</a>
+				</p>
+			</footer>
 		</main>
 	)
 }
