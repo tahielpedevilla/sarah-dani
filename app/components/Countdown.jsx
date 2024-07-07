@@ -38,7 +38,7 @@ export default function Countdown({ targetDate }) {
 	return (
 		<section className="bg-[url('/countdown-bg.jpg')] bg-cover w-full">
 			<div className="py-32 bg-black/50 h-full w-full flex flex-col items-center justify-center text-center">
-				<h2 className={`${monteCarlo.className} text-6xl`}>
+				<h2 className={`${monteCarlo.className} text-4xl lg:text-6xl`}>
 					{timeLeft.isFinished ? "¡Ha llegado el momento!" : "Faltan"}
 				</h2>
 				<ul className="flex justify-center items-center mt-8 space-x-4 lg:space-x-6">
@@ -68,7 +68,7 @@ export default function Countdown({ targetDate }) {
 						</li>
 					))}
 				</ul>
-				<span className={`${monteCarlo.className} text-6xl mt-6`}>
+				<span className={`${monteCarlo.className} text-4xl lg:text-6xl mt-6`}>
 					{timeLeft.isFinished ? "¡Celebremos!" : "para nuestra boda"}
 				</span>
 			</div>
