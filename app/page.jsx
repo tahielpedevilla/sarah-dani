@@ -16,11 +16,11 @@ export default function Home() {
 			<section className="h-screen w-full bg-[url('/hero-bg.jpg')] bg-cover">
 				<div className="bg-black/50 h-full w-full flex items-center justify-center relative">
 					<div className="flex items-center justify-center flex-col">
-						<span className="text-xl mb-2">NOS CASAMOS</span>
-						<h1 className={`${monteCarlo.className} text-5xl lg:text-6xl mb-4`}>
+						<span className="text-xl mb-4">NOS CASAMOS</span>
+						<h1 className={`${monteCarlo.className} text-6xl lg:text-6xl mb-4`}>
 							Sarah y Dani
 						</h1>
-						<span className="text-xl">26 de Septiembre 2024</span>
+						<span className="text-xl mt-6">26 de Septiembre 2024</span>
 						<a href="#" className="absolute z-30 flex gap-2 bottom-8 text-lg">
 							Desliza hacia abajo
 							<svg
@@ -45,10 +45,10 @@ export default function Home() {
 				</div>
 			</section>
 			<section className="py-20 px-8 bg-[#B4A180] w-full grid place-items-center">
-				<h3 className="text-center text-xl max-w-[25ch]">
+				<p className="text-center text-xl max-w-[25ch]">
 					A veces lo que empieza como una locura se convierte en lo mejor de tu
 					vida
-				</h3>
+				</p>
 				<svg
 					xmlns="http://www.w3.org/2000/svg"
 					viewBox="0 0 24 24"
@@ -87,23 +87,20 @@ export default function Home() {
 						src="/foto-de-iglesia.png"
 						width="640"
 						height="480"
-						className="w-full object-cover mb-4"
+						className="w-full object-cover"
 						alt="foto de iglesia"
 					/>
 					<div className="border-x-2 border-b-2 border-[#B4A180] bg-[#FAF4EB] flex flex-col items-center py-12 px-8">
 						<h2 className={`${monteCarlo.className} text-4xl mb-8`}>
 							Dónde y Cuándo
 						</h2>
-						<h3 className="text-2xl mb-4">Lugar de la boda</h3>
-						<span className="text-lg mb-2">Garden House Eventos Boutique</span>
-						<span className="text-lg mb-2">18:00 hrs</span>
-						<span className="text-lg mb-8">
-							Una cuadra pasando la Sede de Blooming, Octavo Anillo, Santa Cruz
-							de la Sierra.
+						<span className="text-lg font-semibold mb-2">
+							Garden House Eventos Boutique
 						</span>
+						<span className="text-lg mb-2">Horario recepción: 18:00 hs</span>
 						<a
 							target="_blank"
-							className="uppercase text-lg px-6 py-2 text-white bg-[#B4A180]"
+							className="uppercase text-lg px-8 py-3 text-white bg-[#B4A180] hover:bg-[#a38f6f] transition-colors duration-300 mt-8"
 							href="https://g.co/kgs/sSbPTsG"
 						>
 							Ver mapa
@@ -111,146 +108,41 @@ export default function Home() {
 					</div>
 				</div>
 			</section>
-			<section className="px-8 py-20 bg-[#FFFDF7] text-[#191919] w-full grid place-items-center">
-				<h2 className="text-2xl text-center mb-12">
-					Te compartimos los detalles <br /> de la celebración
+			<section className="px-8 py-20 bg-[#FFFDF7] text-[#191919] w-full">
+				<h2 className={`${monteCarlo.className} text-4xl text-center mb-12`}>
+					Te compartimos los detalles de la celebración
 				</h2>
-				<div className="relative flex items-start gap-6 pl-6 text-[#191919]">
-					<div className="grid gap-6 text-xl relative">
-						<div className="grid gap-4">
-							<div className="flex items-center gap-2">
-								<svg
-									xmlns="http://www.w3.org/2000/svg"
-									width="24"
-									height="24"
-									viewBox="0 0 24 24"
-									fill="none"
-									stroke="currentColor"
-									strokeWidth="2"
-									strokeLinecap="round"
-									strokeLinejoin="round"
-									className="w-4 h-4"
-								>
-									<circle cx="12" cy="12" r="10"></circle>
-									<polyline points="12 6 12 12 16 14"></polyline>
-								</svg>
-								18:00pm Recepción
-							</div>
-							<div className="flex items-center gap-2">
-								<svg
-									xmlns="http://www.w3.org/2000/svg"
-									width="24"
-									height="24"
-									viewBox="0 0 24 24"
-									fill="none"
-									stroke="currentColor"
-									strokeWidth="2"
-									strokeLinecap="round"
-									strokeLinejoin="round"
-									className="w-4 h-4"
-								>
-									<path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2c0 1.1.9 2 2 2h5v5c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2h-2z"></path>
-								</svg>
-								18:30pm Ceremonia
-							</div>
-							<div className="flex items-center gap-2">
-								<svg
-									xmlns="http://www.w3.org/2000/svg"
-									width="24"
-									height="24"
-									viewBox="0 0 24 24"
-									fill="none"
-									stroke="currentColor"
-									strokeWidth="2"
-									strokeLinecap="round"
-									strokeLinejoin="round"
-									className="w-4 h-4"
-								>
-									<path d="M15.2 22H8.8a2 2 0 0 1-2-1.79L5 3h14l-1.81 17.21A2 2 0 0 1 15.2 22Z"></path>
-									<path d="M6 12a5 5 0 0 1 6 0 5 5 0 0 0 6 0"></path>
-								</svg>
-								20:00pm Brindis
-							</div>
-							<div className="flex items-center gap-2">
-								<svg
-									xmlns="http://www.w3.org/2000/svg"
-									width="24"
-									height="24"
-									viewBox="0 0 24 24"
-									fill="none"
-									stroke="currentColor"
-									strokeWidth="2"
-									strokeLinecap="round"
-									strokeLinejoin="round"
-									className="w-4 h-4"
-								>
-									<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
-									<path d="M7 2v20"></path>
-									<path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path>
-								</svg>
-								20:30pm Cena
-							</div>
-							<div className="flex items-center gap-2">
-								<svg
-									xmlns="http://www.w3.org/2000/svg"
-									width="24"
-									height="24"
-									viewBox="0 0 24 24"
-									fill="none"
-									stroke="currentColor"
-									strokeWidth="2"
-									strokeLinecap="round"
-									strokeLinejoin="round"
-									className="w-4 h-4"
-								>
-									<path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"></path>
-									<path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"></path>
-									<path d="M2 21h20"></path>
-									<path d="M7 8v3"></path>
-									<path d="M12 8v3"></path>
-									<path d="M17 8v3"></path>
-									<path d="M7 4h0.01"></path>
-									<path d="M12 4h0.01"></path>
-									<path d="M17 4h0.01"></path>
-								</svg>
-								21:00pm Pastel
-							</div>
-							<div className="flex items-center gap-2">
-								<svg
-									xmlns="http://www.w3.org/2000/svg"
-									width="24"
-									height="24"
-									viewBox="0 0 24 24"
-									fill="none"
-									stroke="currentColor"
-									strokeWidth="2"
-									strokeLinecap="round"
-									strokeLinejoin="round"
-									className="w-4 h-4"
-								>
-									<circle cx="8" cy="18" r="4"></circle>
-									<path d="M12 18V2l7 4"></path>
-								</svg>
-								21:30pm Baile
-							</div>
-							<div className="flex items-center gap-2">
-								<svg
-									xmlns="http://www.w3.org/2000/svg"
-									width="24"
-									height="24"
-									viewBox="0 0 24 24"
-									fill="none"
-									stroke="currentColor"
-									strokeWidth="2"
-									strokeLinecap="round"
-									strokeLinejoin="round"
-									className="w-4 h-4"
-								>
-									<circle cx="12" cy="12" r="10"></circle>
-									<polyline points="12 6 12 12 16 14"></polyline>
-								</svg>
-								01:00am Fin de evento
-							</div>
+				<div className="max-w-md mx-auto">
+					<div className="grid gap-6 text-xl text-center">
+						<div className="pb-4">
+							<p className="font-semibold">18:00</p>
+							<p className={`${monteCarlo.className} text-3xl`}>Recepción</p>
+						</div>
+						<div className="pb-4">
+							<p className="font-semibold">18:30</p>
+							<p className={`${monteCarlo.className} text-3xl`}>Ceremonia</p>
+						</div>
+						<div className="pb-4">
+							<p className="font-semibold">20:00</p>
+							<p className={`${monteCarlo.className} text-3xl`}>Brindis</p>
+						</div>
+						<div className="pb-4">
+							<p className="font-semibold">20:30</p>
+							<p className={`${monteCarlo.className} text-3xl`}>Cena</p>
+						</div>
+						<div className="pb-4">
+							<p className="font-semibold">21:00</p>
+							<p className={`${monteCarlo.className} text-3xl`}>Pastel</p>
+						</div>
+						<div className="pb-4">
+							<p className="font-semibold">21:30</p>
+							<p className={`${monteCarlo.className} text-3xl`}>Baile</p>
+						</div>
+						<div>
+							<p className="font-semibold">01:00</p>
+							<p className={`${monteCarlo.className} text-3xl`}>
+								Fin de evento
+							</p>
 						</div>
 					</div>
 				</div>
@@ -258,9 +150,9 @@ export default function Home() {
 			<ConfirmationForm />
 			<section className="text-[#191919] px-8 py-20 bg-[#FFFDF7] w-full">
 				<div className="flex flex-col space-y-4 max-w-lg mb-8 text-center mx-auto">
-					<h3 className="text-2xl leading-none tracking-tight">
+					<h2 className={`${monteCarlo.className} text-4xl text-center`}>
 						Regalos de boda
-					</h3>
+					</h2>
 					<p className="text-lg">
 						Agradecemos que quieras bendecirnos en el comienzo de nuestra nueva
 						vida juntos. Como vivimos en España, no podemos recibir regalos
@@ -287,10 +179,10 @@ export default function Home() {
 							</div>
 						</div>
 					</div>
-					<div className="space-y-4">
+					<div className="space-y-8">
 						<h3 className="text-xl font-medium mb-4">PayPal</h3>
 						<a
-							className="uppercase text-lg px-6 py-2 text-white bg-[#B4A180]"
+							className="uppercase text-lg px-8 py-3 text-white bg-[#B4A180] hover:bg-[#a38f6f] transition-colors duration-300"
 							href="https://www.paypal.com/donate?hosted_button_id=PH7N6J48TQ6SW"
 						>
 							@SarahvMolina

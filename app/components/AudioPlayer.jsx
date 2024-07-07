@@ -45,18 +45,20 @@ const AudioPlayer = () => {
 				<div
 					className={`fixed inset-0 px-6 flex items-center justify-center z-[9999]`}
 				>
-					<div className="bg-[#B4A180] shadow-lg py-8 px-6 text-center">
-						<p>¿Querés ver la invitación mientras escuchas una canción?</p>
-						<div className="mt-4 flex justify-center gap-4">
+					<div className="bg-[#9f917a] shadow-lg py-16 px-6 text-center">
+						<p className="text-lg">
+							¿Querés ver la invitación mientras escuchas una canción?
+						</p>
+						<div className="mt-4 flex items-center justify-center gap-4">
 							<button
 								onClick={() => handleMusicChoice(true)}
-								className="border py-2 px-6 text-center text-[#B4A180] hover:bg-[#d0bfa0] border-[#958364] flex items-center justify-center leading-snug bg-[#B4A180] hover:border-[#B4A180] transition-colors duration-300"
+								className="uppercase text-lg px-6 py-2 text-[#B4A180] bg-white"
 							>
 								Sí
 							</button>
 							<button
 								onClick={() => handleMusicChoice(false)}
-								className="uppercase text-lg px-6 py-2 text-white bg-[#B4A180] mt-12"
+								className="uppercase text-lg px-6 py-2 text-white border border-white"
 							>
 								No, gracias.
 							</button>
