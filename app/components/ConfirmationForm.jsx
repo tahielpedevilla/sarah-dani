@@ -29,10 +29,10 @@ export default function ConfirmationForm() {
 	}
 
 	return (
-		<section className="px-8 py-20 bg-[#FFFDF7] text-[#191919] w-full grid place-items-center">
+		<section className="px-8 pb-20 bg-[#FFFDF7] text-[#191919] w-full grid place-items-center">
 			<div className="max-w-md mx-auto">
 				<div className="flex flex-col items-center space-y-4 mb-8 text-center">
-					<h2 className={`${monteCarlo.className} text-4xl text-center mb-12`}>
+					<h2 className={`${monteCarlo.className} text-4xl text-center`}>
 						Confirma tu asistencia a la boda
 					</h2>
 					<p className="text-lg">
