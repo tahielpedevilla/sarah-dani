@@ -182,6 +182,7 @@ export default function Home() {
 					<div className="space-y-8">
 						<h3 className="text-xl font-medium mb-4">PayPal</h3>
 						<a
+							target="_blank"
 							className="uppercase text-lg px-8 py-3 text-white bg-[#B4A180] hover:bg-[#a38f6f] transition-colors duration-300"
 							href="https://www.paypal.com/donate?hosted_button_id=PH7N6J48TQ6SW"
 						>
