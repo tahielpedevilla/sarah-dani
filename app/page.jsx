@@ -5,7 +5,7 @@ import { MonteCarlo } from "next/font/google"
 import AudioPlayer from "./components/AudioPlayer"
 import Countdown from "./components/Countdown"
 import ConfirmationForm from "./components/ConfirmationForm"
-import Carousel from "./components/carousel"
+import Carousel from "./components/Carousel"
 
 export const monteCarlo = MonteCarlo({ subsets: ["latin"], weight: ["400"] })
 
