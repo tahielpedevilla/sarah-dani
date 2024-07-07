@@ -288,7 +288,7 @@ export default function Home() {
 				<p className="text-sm text-[#191919] text-center">
 					Desarrollado por{" "}
 					<a
-						href="http://tahielpedevilla.com"
+						href="https://www.tahielpedevilla.com"
 						className="font-medium text-[#B4A180] hover:text-[#8C7A5B] transition-colors duration-300"
 						target="_blank"
 						rel="noopener noreferrer"
