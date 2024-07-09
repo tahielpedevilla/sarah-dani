@@ -24,14 +24,14 @@ export default function Carousel() {
 			{images.map((image, index) => (
 				<SwiperSlide
 					key={index}
-					className="max-w-[80%] bg-[#B4A180] w-full first:ml-6 last:mr-6"
+					className="max-w-[70%] bg-[#B4A180] w-full first:ml-6 last:mr-6"
 				>
 					<Image
 						loading="eager"
 						alt={`sarah & dani ${index}`}
 						width={3456}
 						height={5184}
-						className="shrink-0 aspect-[3/4] object-cover bg-[#B4A180]"
+						className="shrink-0 aspect-[4/6] object-cover"
 						src={image}
 					/>
 				</SwiperSlide>

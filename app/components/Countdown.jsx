@@ -36,7 +36,7 @@ export default function Countdown({ targetDate }) {
 	}, [updateTimeLeft])
 
 	return (
-		<section className="bg-[url('/countdown-bg.jpg')] bg-cover w-full">
+		<section className="bg-[url('/countdown-bg.jpg')] bg-center bg-cover w-full">
 			<div className="py-32 bg-black/50 h-full w-full flex flex-col items-center justify-center text-center">
 				<h2 className={`${monteCarlo.className} text-4xl lg:text-6xl`}>
 					{timeLeft.isFinished ? "¡Ha llegado el momento!" : "Faltan"}

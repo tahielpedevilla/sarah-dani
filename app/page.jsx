@@ -13,7 +13,7 @@ export default function Home() {
 	return (
 		<main className="flex relative lg:max-w-3xl mx-auto min-h-screen flex-col items-center border-x border-x-[#B4A180]">
 			<AudioPlayer />
-			<section className="h-[100svh] w-full bg-[url('/hero-bg.jpg')] bg-cover">
+			<section className="h-[100svh] bg-center w-full bg-[url('/hero-bg.jpg')] bg-cover">
 				<div className="bg-black/50 h-full w-full flex items-center justify-center relative">
 					<div className="flex items-center justify-center flex-col">
 						<span className="text-xl mb-4">NOS CASAMOS</span>
@@ -46,8 +46,8 @@ export default function Home() {
 			</section>
 			<section className="py-20 px-8 bg-[#B4A180] w-full grid place-items-center">
 				<p className="text-center text-xl max-w-[25ch]">
-					A veces lo que empieza como una locura se convierte en lo mejor de tu
-					vida
+					El amor es una decisión y nosotros decidimos decirnos sí cada día de
+					nuestra vida
 				</p>
 				<svg
 					xmlns="http://www.w3.org/2000/svg"
@@ -84,11 +84,11 @@ export default function Home() {
 			<section className="px-8 py-20 bg-[#FFFDF7] text-[#191919] w-full grid place-items-center">
 				<div className="w-full text-center">
 					<Image
-						src="/foto-de-iglesia.png"
-						width="640"
-						height="480"
+						src="/foto-del-lugar.webp"
+						width="2048"
+						height="1364"
 						className="w-full object-cover"
-						alt="foto de iglesia"
+						alt="garden house eventos boutique"
 					/>
 					<div className="border-x-2 border-b-2 border-[#B4A180] bg-[#FAF4EB] flex flex-col items-center py-12 px-8">
 						<h2 className={`${monteCarlo.className} text-4xl mb-8`}>
@@ -97,7 +97,7 @@ export default function Home() {
 						<span className="text-lg font-semibold mb-2">
 							Garden House Eventos Boutique
 						</span>
-						<span className="text-lg mb-2">Horario recepción: 18:00 hs</span>
+						<span className="text-lg mb-2">Recepción: 18:00 hs</span>
 						<a
 							target="_blank"
 							className="uppercase text-lg px-8 py-3 text-white bg-[#B4A180] hover:bg-[#a38f6f] transition-colors duration-300 mt-8"
@@ -225,7 +225,7 @@ export default function Home() {
 					<p className="text-lg">
 						Agradecemos que quieras bendecirnos en el comienzo de nuestra nueva
 						vida juntos. Como vivimos en España, no podemos recibir regalos
-						físicos, pero aquí te dejamos algunas opciones:
+						físicos, pero aquí te dejamos algunas opciones.
 					</p>
 				</div>
 				<div className="grid gap-8 text-center mx-auto">
