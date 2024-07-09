@@ -115,31 +115,31 @@ export default function Home() {
 				<div className="max-w-md mx-auto">
 					<div className="grid gap-6 text-xl text-center">
 						<div className="pb-4">
-							<p className="font-semibold">18:00</p>
+							<p className="font-semibold">18:00 hs</p>
 							<p className={`${monteCarlo.className} text-3xl`}>Recepción</p>
 						</div>
 						<div className="pb-4">
-							<p className="font-semibold">18:30</p>
+							<p className="font-semibold">18:30 hs</p>
 							<p className={`${monteCarlo.className} text-3xl`}>Ceremonia</p>
 						</div>
 						<div className="pb-4">
-							<p className="font-semibold">20:00</p>
+							<p className="font-semibold">20:00 hs</p>
 							<p className={`${monteCarlo.className} text-3xl`}>Brindis</p>
 						</div>
 						<div className="pb-4">
-							<p className="font-semibold">20:30</p>
+							<p className="font-semibold">20:30 hs</p>
 							<p className={`${monteCarlo.className} text-3xl`}>Cena</p>
 						</div>
 						<div className="pb-4">
-							<p className="font-semibold">21:00</p>
+							<p className="font-semibold">21:00 hs</p>
 							<p className={`${monteCarlo.className} text-3xl`}>Pastel</p>
 						</div>
 						<div className="pb-4">
-							<p className="font-semibold">21:30</p>
+							<p className="font-semibold">21:30 hs</p>
 							<p className={`${monteCarlo.className} text-3xl`}>Baile</p>
 						</div>
 						<div>
-							<p className="font-semibold">01:00</p>
+							<p className="font-semibold">01:00 hs</p>
 							<p className={`${monteCarlo.className} text-3xl`}>
 								Fin de evento
 							</p>
