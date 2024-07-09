@@ -109,10 +109,11 @@ export default function Home() {
 				</div>
 			</section>
 			<section className="px-8 py-20 bg-[#FFFDF7] text-[#191919] w-full">
-				<h2 className={`${monteCarlo.className} text-4xl text-center mb-12`}>
+				<h2 className={`${monteCarlo.className} text-4xl text-center mb-6`}>
 					Te compartimos los detalles de la celebración
 				</h2>
-				<div className="max-w-md mx-auto">
+				<hr className="bg-[#191919] h-[1px] w-1/3 mx-auto" />
+				<div className="max-w-md mx-auto mt-8">
 					<div className="grid gap-6 text-xl text-center">
 						<div className="pb-4">
 							<p className="font-semibold">18:00 hs</p>
