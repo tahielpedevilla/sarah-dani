@@ -78,45 +78,26 @@ export default function ConfirmationForm() {
 							)}
 						</div>
 						<div className="space-y-2">
-							<label className="font-medium leading-none" htmlFor="adults">
-								Número de adultos
+							<label className="font-medium leading-none" htmlFor="guests">
+								Número de asistentes
 							</label>
 							<select
 								className="flex h-12 w-full border border-[#B4A180] bg-background px-4 py-2 text-lg focus-visible:outline-none focus-visible:border-[#B4A180] focus-visible:ring-2 focus-visible:ring-[#B4A180]"
-								name="adults"
-								{...register("adults", {
-									required: "Selecciona el número de adultos",
+								name="guests"
+								{...register("guests", {
+									required: "Por favor, selecciona el número de asistentes",
 								})}
 							>
-								{[...Array(10)].map((_, i) => (
-									<option key={i} value={i + 1}>
+								<option value="">Selecciona el número de invitados</option>
+								<option value="0">No podremos asistir</option>
+								{[...Array(2)].map((_, i) => (
+									<option key={i + 1} value={i + 1}>
 										{i + 1}
 									</option>
 								))}
 							</select>
-							{errors.adults && (
-								<p className="text-red-500">{errors.adults.message}</p>
-							)}
-						</div>
-						<div className="space-y-2">
-							<label className="font-medium leading-none" htmlFor="children">
-								Número de niños
-							</label>
-							<select
-								className="flex h-12 w-full border border-[#B4A180] bg-background px-4 py-2 text-lg focus-visible:outline-none focus-visible:border-[#B4A180] focus-visible:ring-2 focus-visible:ring-[#B4A180]"
-								name="children"
-								{...register("children", {
-									required: "Selecciona el número de niños",
-								})}
-							>
-								{[...Array(11)].map((_, i) => (
-									<option key={i} value={i}>
-										{i}
-									</option>
-								))}
-							</select>
-							{errors.children && (
-								<p className="text-red-500">{errors.children.message}</p>
+							{errors.guests && (
+								<p className="text-red-500">{errors.guests.message}</p>
 							)}
 						</div>
 						<button
@@ -142,6 +123,12 @@ export default function ConfirmationForm() {
 					)}
 				</div>
 			</div>
+			<h3
+				className={`${monteCarlo.className} text-center text-4xl mt-8 max-w-[15ch]`}
+			>
+				En esta ocasión, nuestra invitación no puede extenderse a los niños.
+				Agradecemos su comprensión.
+			</h3>
 		</section>
 	)
 }
