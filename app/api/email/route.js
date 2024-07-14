@@ -2,7 +2,7 @@ import { NextResponse } from "next/server"
 import nodemailer from "nodemailer"
 
 export async function POST(request) {
-	const { name, contact, adults, children } = await request.json()
+	const { name, contact, guests } = await request.json()
 
 	const transport = nodemailer.createTransport({
 		service: "gmail",
@@ -44,8 +44,7 @@ export async function POST(request) {
         <div class="details">
           <div class="detail-item"><span class="label">Nombre:</span> ${name}</div>
           <div class="detail-item"><span class="label">Número de contacto:</span> ${contact}</div>
-          <div class="detail-item"><span class="label">Adultos:</span> ${adults}</div>
-          <div class="detail-item"><span class="label">Niños:</span> ${children}</div>
+          <div class="detail-item"><span class="label">Asistentes:</span> ${guests}</div>
         </div>
       </body>
     </html>

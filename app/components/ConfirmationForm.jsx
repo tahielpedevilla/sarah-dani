@@ -67,10 +67,6 @@ export default function ConfirmationForm() {
 								type="tel"
 								{...register("contact", {
 									required: "El número de contacto es requerido",
-									pattern: {
-										value: /^[0-9]+$/,
-										message: "Por favor, ingresa solo números",
-									},
 								})}
 							/>
 							{errors.contact && (
