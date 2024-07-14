@@ -97,7 +97,7 @@ export default function ConfirmationForm() {
 							)}
 						</div>
 						<button
-							className="uppercase block mx-auto text-lg px-8 py-3 text-white bg-[#B4A180] hover:bg-[#a38f6f] transition-colors duration-300 disabled:bg-gray-400"
+							className="uppercase block mx-auto text-lg px-8 py-3 text-white bg-[#B4A180] hover:bg-[#a38f6f] transition-colors duration-300 disabled:bg-gray-400 disabled:cursor-not-allowed"
 							type="submit"
 							disabled={formSubmitted || submitStatus === "sending"}
 						>
