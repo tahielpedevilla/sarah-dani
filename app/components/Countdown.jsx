@@ -1,10 +1,10 @@
 "use client"
 
 import { useState, useEffect, useCallback } from "react"
-import { monteCarlo } from "../page" // Assuming this import is correct
+import { monteCarlo } from "../page"
 
 const calculateTimeLeft = (targetDate) => {
-	const difference = new Date(targetDate) - new Date()
+	const difference = new Date(targetDate).getTime() - Date.now()
 
 	if (difference > 0) {
 		return {
@@ -25,9 +25,11 @@ const formatTime = (value) => value.toString().padStart(2, "0")
 
 export default function Countdown({ targetDate }) {
 	const [timeLeft, setTimeLeft] = useState(() => calculateTimeLeft(targetDate))
+	const [, forceUpdate] = useState()
 
 	const updateTimeLeft = useCallback(() => {
 		setTimeLeft(calculateTimeLeft(targetDate))
+		forceUpdate({})
 	}, [targetDate])
 
 	useEffect(() => {
