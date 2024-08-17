@@ -12,6 +12,8 @@ export async function POST(request) {
 		},
 	})
 
+  const guestsDisplay = guests === "0" ? "No podremos asistir" : guests
+
 	const confirmationMessage = `
     <html>
       <head>
@@ -44,7 +46,7 @@ export async function POST(request) {
         <div class="details">
           <div class="detail-item"><span class="label">Nombre:</span> ${name}</div>
           <div class="detail-item"><span class="label">Número de contacto:</span> ${contact}</div>
-          <div class="detail-item"><span class="label">Asistentes:</span> ${guests}</div>
+          <div class="detail-item"><span class="label">Asistentes:</span> ${guestsDisplay}</div>
         </div>
       </body>
     </html>
